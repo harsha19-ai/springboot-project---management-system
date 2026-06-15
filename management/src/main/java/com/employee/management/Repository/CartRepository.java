@@ -9,4 +9,5 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface CartRepository extends JpaRepository<CartItem,Long> {
     CartItem findByStudentAndProduct(Student student, Product product);
+    void deleteByStudentIdAndProductId(Student student,Product product);
 }
